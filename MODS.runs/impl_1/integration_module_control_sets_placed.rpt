@@ -1,0 +1,251 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Mon Nov  4 04:20:26 2024
+| Host         : LAPTOP-V7GV2CQJ running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file integration_module_control_sets_placed.rpt
+| Design       : integration_module
+| Device       : xc7a35t
+-----------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |   181 |
+| Unused register locations in slices containing registers |   182 |
++----------------------------------------------------------+-------+
+
+
+2. Histogram
+------------
+
++--------+--------------+
+| Fanout | Control Sets |
++--------+--------------+
+|      2 |            4 |
+|      4 |            1 |
+|      8 |           14 |
+|     10 |            5 |
+|     12 |           11 |
+|     14 |            3 |
+|    16+ |          143 |
++--------+--------------+
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |             760 |          183 |
+| No           | No                    | Yes                    |              40 |            5 |
+| No           | Yes                   | No                     |             586 |           91 |
+| Yes          | No                    | No                     |             952 |          180 |
+| Yes          | No                    | Yes                    |              18 |            3 |
+| Yes          | Yes                   | No                     |             926 |          158 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++-----------------------------------------------+------------------------------------------------------+------------------------------------------------------+------------------+----------------+
+|                  Clock Signal                 |                     Enable Signal                    |                   Set/Reset Signal                   | Slice Load Count | Bel Load Count |
++-----------------------------------------------+------------------------------------------------------+------------------------------------------------------+------------------+----------------+
+| ~clk6p25m_BUFG                                |                                                      |                                                      |                1 |              2 |
+|  CLOCK_IBUF_BUFG                              | TX_face                                              |                                                      |                1 |              2 |
+|  CLOCK_IBUF_BUFG                              | cd/down_counter/TX_drawer                            |                                                      |                1 |              2 |
+|  CLOCK_IBUF_BUFG                              | TX_happy                                             |                                                      |                1 |              2 |
+|  clk6p25m_BUFG                                |                                                      |                                                      |                2 |              4 |
+|  CLOCK_IBUF_BUFG                              | paint_receiver/uart_rx_1/bit_index[4]_i_2__0_n_0     | paint_receiver/uart_rx_1/bit_index[4]_i_1__2_n_0     |                1 |              8 |
+|  m1/clkUspeed/I199                            |                                                      |                                                      |                1 |              8 |
+|  CLOCK_IBUF_BUFG                              | cd/down_counter/reg_word_length                      | cd/down_counter/reg_word_length_reg[3]               |                2 |              8 |
+|  CLOCK_IBUF_BUFG                              |                                                      | mouse/Inst_Ps2Interface/data_inter0                  |                1 |              8 |
+|  CLOCK_IBUF_BUFG                              |                                                      | mouse/Inst_Ps2Interface/clk_inter0                   |                1 |              8 |
+|  clk6p25m_BUFG                                | face_guesser/message_offset                          |                                                      |                1 |              8 |
+|  clk6p25m_BUFG                                | face_drawer/message_offset                           |                                                      |                2 |              8 |
+|  CLOCK_IBUF_BUFG                              | nolabel_line246/shift_position                       |                                                      |                2 |              8 |
+|  CLOCK_IBUF_BUFG                              |                                                      | btnU_IBUF                                            |                3 |              8 |
+|  CLOCK_IBUF_BUFG                              | mouse/Inst_Ps2Interface/shift_frame                  | mouse/Inst_Ps2Interface/reset_bit_count              |                2 |              8 |
+|  CLOCK_IBUF_BUFG                              | kbd_inst/FSM_sequential_current_state_reg[0][0]      |                                                      |                2 |              8 |
+|  CLOCK_IBUF_BUFG                              | paintpix/size_x                                      | paintpix/size_y[3]_i_1_n_0                           |                2 |              8 |
+|  CLOCK_IBUF_BUFG                              | paintpix/size_x[3]_i_2_n_0                           | paintpix/size_x                                      |                3 |              8 |
+|  CLOCK_IBUF_BUFG                              | paintpix/pen_color[11]_i_1_n_0                       |                                                      |                1 |              8 |
+|  CLOCK_IBUF_BUFG                              | m1/E[0]                                              | mouse/SS[0]                                          |                2 |             10 |
+|  oled_display_inst/reg_oled_data_reg[12]_0[0] |                                                      |                                                      |                3 |             10 |
+|  kbd_inst/reg_oled_data_reg[10]               |                                                      |                                                      |                3 |             10 |
+|  CLOCK_IBUF_BUFG                              | paintpix/uart_tx_1/bit_index[4]_i_1_n_0              |                                                      |                2 |             10 |
+|  CLOCK_IBUF_BUFG                              | paintpix/pix_select[1]_i_1_n_0                       |                                                      |                3 |             10 |
+|  CLOCK_IBUF_BUFG                              | kbd_inst/textbox_mem[5][5]_i_2_n_0                   | kbd_inst/textbox_mem[5][5]_i_1_n_0                   |                1 |             12 |
+|  CLOCK_IBUF_BUFG                              | kbd_inst/textbox_mem[8][5]_i_2_n_0                   | mouse/textbox_mem_reg[8][0][0]                       |                1 |             12 |
+|  CLOCK_IBUF_BUFG                              | kbd_inst/textbox_mem[3][5]_i_2_n_0                   | kbd_inst/textbox_mem[3][5]_i_1_n_0                   |                1 |             12 |
+|  CLOCK_IBUF_BUFG                              | mouse/textbox_mem_reg[9][5][0]                       | kbd_inst/textbox_mem[9][5]_i_1_n_0                   |                2 |             12 |
+|  CLOCK_IBUF_BUFG                              | kbd_inst/textbox_mem[2][5]_i_2_n_0                   | kbd_inst/textbox_mem[2][5]_i_1_n_0                   |                2 |             12 |
+|  CLOCK_IBUF_BUFG                              | mouse/Inst_Ps2Interface/right_down_reg               |                                                      |                3 |             12 |
+|  CLOCK_IBUF_BUFG                              | kbd_inst/textbox_mem[1][5]_i_2_n_0                   | kbd_inst/textbox_mem[1][5]_i_1_n_0                   |                1 |             12 |
+|  CLOCK_IBUF_BUFG                              | kbd_inst/textbox_mem[6][5]_i_2_n_0                   | kbd_inst/textbox_mem[6][5]_i_1_n_0                   |                1 |             12 |
+|  CLOCK_IBUF_BUFG                              | kbd_inst/textbox_mem[0][5]_i_2_n_0                   | mouse/SR[0]                                          |                1 |             12 |
+|  CLOCK_IBUF_BUFG                              | kbd_inst/textbox_mem[4][5]_i_2_n_0                   | mouse/textbox_mem_reg[4][0][0]                       |                2 |             12 |
+|  CLOCK_IBUF_BUFG                              | kbd_inst/textbox_mem[7][5]_i_2_n_0                   | kbd_inst/textbox_mem[7][5]_i_1_n_0                   |                1 |             12 |
+|  CLOCK_IBUF_BUFG                              | mouse/Inst_Ps2Interface/delay_63clk_count[6]_i_2_n_0 | mouse/Inst_Ps2Interface/delay_63clk_count[6]_i_1_n_0 |                2 |             14 |
+|  CLOCK_IBUF_BUFG                              | uart_rx84/bit_index[6]_i_2_n_0                       | uart_rx84/bit_index[6]_i_1__0_n_0                    |                3 |             14 |
+|  CLOCK_IBUF_BUFG                              | uart_tx84/bit_index[6]_i_1_n_0                       |                                                      |                2 |             14 |
+|  CLOCK_IBUF_BUFG                              | mouse/Inst_Ps2Interface/x_inc_reg[0]                 |                                                      |                2 |             16 |
+|  CLOCK_IBUF_BUFG                              | mouse/Inst_Ps2Interface/y_inc_reg[0]                 |                                                      |                4 |             16 |
+|  CLOCK_IBUF_BUFG                              | mouse/write_data                                     |                                                      |                2 |             16 |
+|  CLOCK_IBUF_BUFG                              | mouse/Inst_Ps2Interface/load_rx_data                 |                                                      |                2 |             16 |
+|  CLOCK_IBUF_BUFG                              | cd/down_counter/times_up_i_1_n_0                     | cd/pulse_reset/AS[0]                                 |                3 |             18 |
+|  CLOCK_IBUF_BUFG                              | mouse/Inst_Ps2Interface/frame[9]_i_1_n_0             |                                                      |                3 |             20 |
+|  CLOCK_IBUF_BUFG                              | uart_tx84/clk_count[8]_i_1_n_0                       |                                                      |                6 |             20 |
+|  CLOCK_IBUF_BUFG                              |                                                      | mouse/mouse_x_reg[4]                                 |                8 |             20 |
+|  CLOCK_IBUF_BUFG                              | mouse/Inst_Ps2Interface/delay_20us_count[10]_i_2_n_0 | mouse/Inst_Ps2Interface/delay_20us_count[10]_i_1_n_0 |                3 |             22 |
+|  CLOCK_IBUF_BUFG                              | paintpix/uart_tx_1/clk_count[9]_i_1_n_0              |                                                      |                6 |             22 |
+|  kbd_inst/E[0]                                |                                                      |                                                      |                6 |             22 |
+|  oled_display_inst/reg_oled_data_reg[10][0]   |                                                      |                                                      |                6 |             22 |
+|  CLOCK_IBUF_BUFG                              | m1/oled_data[15]_i_1_n_0                             |                                                      |                5 |             24 |
+|  CLOCK_IBUF_BUFG                              | mouse/y_new_reg_n_0                                  |                                                      |                5 |             24 |
+|  CLOCK_IBUF_BUFG                              | mouse/x_new_reg_n_0                                  |                                                      |                6 |             24 |
+|  CLOCK_IBUF_BUFG                              | mouse/clear                                          |                                                      |                4 |             26 |
+|  CLOCK_IBUF_BUFG                              | mouse/Inst_Ps2Interface/delay_100us_count[0]_i_2_n_0 | mouse/Inst_Ps2Interface/clear_0                      |                4 |             28 |
+|  CLOCK_IBUF_BUFG                              | oled_display_inst/E[0]                               |                                                      |                9 |             32 |
+|  CLOCK_IBUF_BUFG                              | reg_oled_data[15]_i_1_n_0                            |                                                      |                7 |             32 |
+|  CLOCK_IBUF_BUFG                              | nolabel_line246/active_pattern                       |                                                      |                4 |             32 |
+|  CLOCK_IBUF_BUFG                              | nolabel_line246/initialize_pattern                   |                                                      |               11 |             32 |
+|  CLOCK_IBUF_BUFG                              | nolabel_line246/led_pattern[15]_i_1_n_0              |                                                      |                7 |             32 |
+|  CLOCK_IBUF_BUFG                              | uart_rx84/clk_count[15]_i_2_n_0                      | uart_rx84/clk_count[15]_i_1_n_0                      |                7 |             32 |
+|  CLOCK_IBUF_BUFG                              | paint_receiver/uart_rx_1/clk_count[15]_i_2__0_n_0    | paint_receiver/uart_rx_1/clk_count[15]_i_1__0_n_0    |                7 |             32 |
+| ~clk6p25m_BUFG                                |                                                      | oled_display_inst/frame_counter[16]_i_1_n_0          |                5 |             34 |
+|  clk6p25m_BUFG                                |                                                      | face_drawer/animation_counter[19]_i_1__0_n_0         |                5 |             40 |
+|  clk6p25m_BUFG                                |                                                      | face_guesser/animation_counter[19]_i_1_n_0           |                6 |             40 |
+|  CLOCK_IBUF_BUFG                              |                                                      | cd/pulse_reset/AS[0]                                 |                5 |             40 |
+| ~clk6p25m_BUFG                                | oled_display_inst/delay[0]_i_1_n_0                   |                                                      |                5 |             40 |
+|  CLOCK_IBUF_BUFG                              |                                                      | mouse/mouse_y_reg[5]_0                               |               10 |             46 |
+|  CLOCK_IBUF_BUFG                              |                                                      | mouse/reset_timeout_cnt_reg_n_0                      |                6 |             48 |
+|  CLOCK_IBUF_BUFG                              |                                                      | mouse/reset_periodic_check_cnt__0                    |                7 |             52 |
+|  CLOCK_IBUF_BUFG                              | paintpix/uart_tx_1/tx_data_reg[28]_i_1_n_0           |                                                      |               12 |             58 |
+|  CLOCK_IBUF_BUFG                              | paintpix/uart_tx_1/E[0]                              |                                                      |               18 |             58 |
+|  CLOCK_IBUF_BUFG                              | ready_for_loop_reg_n_0                               | internal_count[31]_i_1__0_n_0                        |                8 |             62 |
+| ~clk6p25m_BUFG                                | oled_display_inst/state                              |                                                      |               11 |             64 |
+|  CLOCK_IBUF_BUFG                              |                                                      | slow_clk1/clear                                      |                8 |             64 |
+|  CLOCK_IBUF_BUFG                              |                                                      | m1/clkUspeed/clear                                   |                8 |             64 |
+|  CLOCK_IBUF_BUFG                              |                                                      | cd/down_counter/internal_count[31]_i_1_n_0           |                9 |             64 |
+|  CLOCK_IBUF_BUFG                              | mouse/textbox_length                                 | mouse/word_submitted_reg                             |                8 |             64 |
+| ~clk6p25m_BUFG                                |                                                      | oled_display_inst/spi_word[39]_i_1_n_0               |               14 |             90 |
+|  CLOCK_IBUF_BUFG                              | mouse/word_submitted_reg                             |                                                      |               19 |            128 |
+|  CLOCK_IBUF_BUFG                              | kbd_inst/drawer_word_reg[83]                         | cd/down_counter/drawer_word_reg[77]_0                |               12 |            128 |
+|  CLOCK_IBUF_BUFG                              | uart_tx84/tx_data_reg[83]_i_1_n_0                    |                                                      |               11 |            128 |
+|  CLOCK_IBUF_BUFG                              | cd/down_counter/comparison_word_reg[0]               | cd/down_counter/comparison_word_reg[0]_0             |               21 |            168 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4160_4223_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4224_4287_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1024_1087_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1152_1215_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1088_1151_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_128_191_0_2_i_1_n_0      |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1216_1279_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1344_1407_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_320_383_0_2_i_1_n_0      |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_256_319_0_2_i_1_n_0      |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_2688_2751_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_2624_2687_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_2816_2879_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_2752_2815_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_2880_2943_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_2944_3007_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3072_3135_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3136_3199_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3008_3071_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3200_3263_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3264_3327_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3328_3391_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3456_3519_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3520_3583_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3392_3455_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3648_3711_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3712_3775_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3584_3647_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3776_3839_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3904_3967_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3968_4031_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_3840_3903_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_384_447_0_2_i_1_n_0      |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4096_4159_0_2_i_4_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4032_4095_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_0_63_0_2_i_4_n_0         |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4480_4543_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4416_4479_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4352_4415_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4288_4351_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_448_511_0_2_i_1_n_0      |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4608_4671_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4544_4607_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4736_4799_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4800_4863_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4864_4927_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4672_4735_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_5120_5183_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_5056_5119_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4928_4991_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_4992_5055_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_5312_5375_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_5184_5247_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_2432_2495_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_512_575_0_2_i_1_n_0      |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_5440_5503_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_5376_5439_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_5504_5567_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_5696_5759_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_5568_5631_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_5632_5695_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_5760_5823_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_5888_5951_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_5824_5887_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_576_639_0_2_i_1_n_0      |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_5952_6015_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_6080_6143_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_6016_6079_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_640_703_0_2_i_1_n_0      |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_704_767_0_2_i_1_n_0      |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_768_831_0_2_i_1_n_0      |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_64_127_0_2_i_1_n_0       |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_832_895_0_2_i_1_n_0      |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_896_959_0_2_i_1_n_0      |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_960_1023_0_2_i_1_n_0     |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_2560_2623_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_2368_2431_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_2304_2367_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_2496_2559_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_2048_2111_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_2176_2239_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_2240_2303_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_2112_2175_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_192_255_0_2_i_1_n_0      |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1984_2047_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1920_1983_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1856_1919_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1792_1855_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1664_1727_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1728_1791_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1600_1663_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1472_1535_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1408_1471_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1280_1343_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_1536_1599_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/oled_memory_reg_r1_5248_5311_0_2_i_1_n_0    |                                                      |               24 |            176 |
+|  CLOCK_IBUF_BUFG                              | paintpix/uart_tx_1/tx_word_index                     | paintpix/uart_tx_1/tx_word_index_reg[6]_rep__1       |               58 |            192 |
+|  CLOCK_IBUF_BUFG                              |                                                      |                                                      |              161 |            682 |
++-----------------------------------------------+------------------------------------------------------+------------------------------------------------------+------------------+----------------+
+
+
